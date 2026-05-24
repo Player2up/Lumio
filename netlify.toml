@@ -6,7 +6,7 @@
 # ⚠️  Replace YOUR_RENDER_URL with your actual Render service URL after deploying the backend
 [[redirects]]
   from   = "/api/*"
-  to     = "https://YOUR_RENDER_URL.onrender.com/api/:splat"
+  to     = "https://lumio-server-tp1y.onrender.com/api/:splat"
   status = 200
   force  = true
 
